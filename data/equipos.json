@@ -1,0 +1,50 @@
+[
+  {
+    "id": 0,
+    "nombre": "Chicago Bulls",
+    "logo": "https://loodibee.com/wp-content/uploads/nba-chicago-bulls-logo.png",
+    "quinteto": [
+      "Michael Jordan",
+      "Scottie Pippen",
+      "Ron Harper",
+      "Dennis Rodman",
+      "Luc Longley"
+    ]
+  },
+  {
+    "id": 1,
+    "nombre": "Los Angeles Lakers",
+    "logo": "https://loodibee.com/wp-content/uploads/nba-los-angeles-lakers-logo.png",
+    "quinteto": [
+      "Magic Johnson",
+      "Byron Scott",
+      "James Worthy",
+      "A.C. Green",
+      "Vlade Divac"
+    ]
+  },
+  {
+    "id": 2,
+    "nombre": "Boston Celtics",
+    "logo": "https://loodibee.com/wp-content/uploads/nba-boston-celtics-logo.png",
+    "quinteto": [
+      "Larry Bird",
+      "Kevin McHale",
+      "Robert Parish",
+      "Dennis Johnson",
+      "Danny Ainge"
+    ]
+  },
+  {
+    "id": 3,
+    "nombre": "Detroit Pistons",
+    "logo": "https://loodibee.com/wp-content/uploads/nba-detroit-pistons-logo.png",
+    "quinteto": [
+      "Isiah Thomas",
+      "Joe Dumars",
+      "Dennis Rodman",
+      "Bill Laimbeer",
+      "Mark Aguirre"
+    ]
+  }
+]
