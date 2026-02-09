@@ -4,11 +4,11 @@
     "nombre": "Chicago Bulls",
     "logo": "https://loodibee.com/wp-content/uploads/nba-chicago-bulls-logo.png",
     "quinteto": [
-      "Michael Jordan",
-      "Scottie Pippen",
-      "Ron Harper",
-      "Dennis Rodman",
-      "Luc Longley"
+      "Ron Artest",
+      "Jalen Rose",
+      "Elton Brand",
+      "Brad Miller",
+      "Trenton Hassell"
     ]
   },
   {
@@ -16,11 +16,11 @@
     "nombre": "Los Angeles Lakers",
     "logo": "https://loodibee.com/wp-content/uploads/nba-los-angeles-lakers-logo.png",
     "quinteto": [
-      "Magic Johnson",
-      "Byron Scott",
-      "James Worthy",
-      "A.C. Green",
-      "Vlade Divac"
+      "Shaquille O'Neal",
+      "Kobe Bryant",
+      "Derek Fisher",
+      "Rick Fox",
+      "Horace Grant"
     ]
   },
   {
@@ -28,11 +28,11 @@
     "nombre": "Boston Celtics",
     "logo": "https://loodibee.com/wp-content/uploads/nba-boston-celtics-logo.png",
     "quinteto": [
-      "Larry Bird",
-      "Kevin McHale",
-      "Robert Parish",
-      "Dennis Johnson",
-      "Danny Ainge"
+      "Paul Pierce",
+      "Antoine Walker",
+      "Kenny Anderson",
+      "Tony Battie",
+      "Walter McCarty"
     ]
   },
   {
@@ -40,11 +40,47 @@
     "nombre": "Detroit Pistons",
     "logo": "https://loodibee.com/wp-content/uploads/nba-detroit-pistons-logo.png",
     "quinteto": [
-      "Isiah Thomas",
+      "Grant Hill",
+      "Jerry Stackhouse",
       "Joe Dumars",
-      "Dennis Rodman",
-      "Bill Laimbeer",
-      "Mark Aguirre"
+      "Christian Laettner",
+      "Ben Wallace"
+    ]
+  },
+  {
+    "id": 4,
+    "nombre": "Golden State Warriors",
+    "logo": "https://loodibee.com/wp-content/uploads/nba-golden-state-warriors-logo.png",
+    "quinteto": [
+      "Latrell Sprewell",
+      "Antawn Jamison",
+      "Larry Hughes",
+      "Danny Fortson",
+      "Erick Dampier"
+    ]
+  },
+  {
+    "id": 5,
+    "nombre": "Philadelphia 76ers",
+    "logo": "https://loodibee.com/wp-content/uploads/nba-philadelphia-76ers-logo.png",
+    "quinteto": [
+      "Allen Iverson",
+      "Eric Snow",
+      "Aaron McKie",
+      "George Lynch",
+      "Theo Ratliff"
+    ]
+  },
+  {
+    "id": 6,
+    "nombre": "Utah Jazz",
+    "logo": "https://loodibee.com/wp-content/uploads/nba-utah-jazz-logo.png",
+    "quinteto": [
+      "John Stockton",
+      "Karl Malone",
+      "Jeff Hornacek",
+      "Bryon Russell",
+      "Greg Ostertag"
     ]
   }
 ]

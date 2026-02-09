@@ -10,7 +10,6 @@ import {
 } from "react-native";
 import equipos from "./data/equipos.json";
 
-
 export default function HomeScreen({ navigation }) {
   const [homeIndex, setHomeIndex] = useState(0);
   const [awayIndex, setAwayIndex] = useState(1);
@@ -56,10 +55,7 @@ export default function HomeScreen({ navigation }) {
       <TouchableOpacity
         style={styles.startButton}
         onPress={() =>
-          navigation.navigate("Versus", {
-            homeTeam,
-            awayTeam
-          })
+          navigation.navigate("Versus", { homeTeam, awayTeam })
         }
       >
         <Text style={styles.startText}>COMENZAR PARTIDO</Text>
@@ -71,7 +67,7 @@ export default function HomeScreen({ navigation }) {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#0d14dd",
+    backgroundColor: "#2b0d88",
     justifyContent: "center"
   },
   row: {
@@ -85,20 +81,20 @@ const styles = StyleSheet.create({
     borderColor: "white"
   },
   logo: {
-    width: 80,
-    height: 80,
+    width: 100,
+    height: 100,
     alignSelf: "center",
     marginBottom: 10
   },
   teamName: {
     color: "white",
-    fontSize: 16,
+    fontSize: 30,
     textAlign: "center",
     marginBottom: 10
   },
   player: {
     color: "white",
-    fontSize: 14
+    fontSize: 22
   },
   button: {
     marginTop: 10,
