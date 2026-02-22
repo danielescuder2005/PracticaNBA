@@ -1,0 +1,86 @@
+[
+  {
+    "id": 0,
+    "nombre": "Chicago Bulls",
+    "logo": "https://loodibee.com/wp-content/uploads/nba-chicago-bulls-logo.png",
+    "quinteto": [
+      "Ron Artest",
+      "Jalen Rose",
+      "Elton Brand",
+      "Brad Miller",
+      "Trenton Hassell"
+    ]
+  },
+  {
+    "id": 1,
+    "nombre": "Los Angeles Lakers",
+    "logo": "https://loodibee.com/wp-content/uploads/nba-los-angeles-lakers-logo.png",
+    "quinteto": [
+      "Shaquille O'Neal",
+      "Kobe Bryant",
+      "Derek Fisher",
+      "Rick Fox",
+      "Horace Grant"
+    ]
+  },
+  {
+    "id": 2,
+    "nombre": "Boston Celtics",
+    "logo": "https://loodibee.com/wp-content/uploads/nba-boston-celtics-logo.png",
+    "quinteto": [
+      "Paul Pierce",
+      "Antoine Walker",
+      "Kenny Anderson",
+      "Tony Battie",
+      "Walter McCarty"
+    ]
+  },
+  {
+    "id": 3,
+    "nombre": "Detroit Pistons",
+    "logo": "https://loodibee.com/wp-content/uploads/nba-detroit-pistons-logo.png",
+    "quinteto": [
+      "Grant Hill",
+      "Jerry Stackhouse",
+      "Joe Dumars",
+      "Christian Laettner",
+      "Ben Wallace"
+    ]
+  },
+  {
+    "id": 4,
+    "nombre": "Golden State Warriors",
+    "logo": "https://loodibee.com/wp-content/uploads/nba-golden-state-warriors-logo.png",
+    "quinteto": [
+      "Latrell Sprewell",
+      "Antawn Jamison",
+      "Larry Hughes",
+      "Danny Fortson",
+      "Erick Dampier"
+    ]
+  },
+  {
+    "id": 5,
+    "nombre": "Philadelphia 76ers",
+    "logo": "https://loodibee.com/wp-content/uploads/nba-philadelphia-76ers-logo.png",
+    "quinteto": [
+      "Allen Iverson",
+      "Eric Snow",
+      "Aaron McKie",
+      "George Lynch",
+      "Theo Ratliff"
+    ]
+  },
+  {
+    "id": 6,
+    "nombre": "Utah Jazz",
+    "logo": "https://loodibee.com/wp-content/uploads/nba-utah-jazz-logo.png",
+    "quinteto": [
+      "John Stockton",
+      "Karl Malone",
+      "Jeff Hornacek",
+      "Bryon Russell",
+      "Greg Ostertag"
+    ]
+  }
+]
